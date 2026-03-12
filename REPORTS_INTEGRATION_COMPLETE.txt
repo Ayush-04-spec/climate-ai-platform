@@ -1,0 +1,120 @@
+============================================================
+REPORTS PAGE - INTEGRATION COMPLETE
+============================================================
+
+CHANGES MADE:
+============================================================
+
+1. Dashboard to Reports Navigation
+   - Added "Generate Reports with this Data" button
+   - Button appears after fetching climate data
+   - Automatically passes coordinates and settings to Reports page
+
+2. Continuous Background
+   - Reports page now uses same video background as Dashboard
+   - Consistent visual experience throughout app
+   - Same overlay gradient effect
+
+3. Pre-filled Coordinates
+   - Reports page receives data from Dashboard
+   - Latitude, longitude, variable, dates auto-filled
+   - Shows confirmation message when data is from Dashboard
+   - Users can still edit values if needed
+
+============================================================
+USER WORKFLOW:
+============================================================
+
+OPTION 1: From Dashboard (Recommended)
+1. Go to Dashboard
+2. Select location on map (or enter coordinates)
+3. Choose variable and date range
+4. Click "Fetch Climate Data"
+5. Click "Generate Reports with this Data"
+6. Reports page opens with all data pre-filled
+7. Click report generation button
+8. Download files
+
+OPTION 2: Direct to Reports
+1. Click "Reports" in navigation
+2. Enter coordinates manually
+3. Choose variable and date range
+4. Click report generation button
+5. Download files
+
+============================================================
+WHAT GETS PASSED:
+============================================================
+
+From Dashboard to Reports:
+- Latitude
+- Longitude
+- Climate Variable (tas/pr/vas)
+- Start Date
+- End Date
+
+All fields are editable on Reports page if needed.
+
+============================================================
+VISUAL CONSISTENCY:
+============================================================
+
+BEFORE:
+- Dashboard: Video background
+- Reports: Purple gradient background
+- Inconsistent experience
+
+AFTER:
+- Dashboard: Video background
+- Reports: Same video background
+- Consistent, professional experience
+
+============================================================
+FILES MODIFIED:
+============================================================
+
+Frontend/Climora/Climora/src/pages/Dashboard.jsx
+- Added useNavigate hook
+- Added goToReports function
+- Added "Generate Reports" button
+
+Frontend/Climora/Climora/src/pages/Dashboard.css
+- Added .reports-nav-button styling
+
+Frontend/Climora/Climora/src/pages/Reports.jsx
+- Added useLocation and useNavigate hooks
+- Receives state from Dashboard
+- Pre-fills form fields
+- Shows data source info
+
+Frontend/Climora/Climora/src/pages/Reports.css
+- Changed to video background
+- Added overlay
+- Added data-source-info styling
+
+============================================================
+TESTING:
+============================================================
+
+Test Workflow 1 (Dashboard to Reports):
+1. Go to Dashboard
+2. Enter: Lat 28.6139, Lon 77.2090
+3. Click "Fetch Climate Data"
+4. Click "Generate Reports with this Data"
+5. Verify Reports page has coordinates pre-filled
+6. Generate report
+
+Test Workflow 2 (Direct to Reports):
+1. Click "Reports" in nav
+2. Enter coordinates manually
+3. Generate report
+
+============================================================
+NO ACTION NEEDED:
+============================================================
+
+Just refresh your browser: Ctrl + R
+
+The integration is complete and ready to use!
+
+============================================================

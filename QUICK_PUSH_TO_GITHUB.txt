@@ -1,0 +1,95 @@
+⚡ QUICK GUIDE: Push to GitHub
+==============================
+
+BEFORE YOU START - SECURITY! 🔒
+--------------------------------
+✅ .gitignore file created (protects API keys)
+⚠️  NEVER commit API keys to GitHub!
+
+STEP 1: Create GitHub Repository
+---------------------------------
+1. Go to: https://github.com/new
+2. Name: climate-data-extraction-app
+3. Description: Climate Data Analysis with AI Chatbot
+4. Choose Public or Private
+5. DON'T initialize with README
+6. Click "Create repository"
+
+STEP 2: Initialize Git (if needed)
+-----------------------------------
+cd "C:\Users\ayush\OneDrive\Desktop\HackOverflow 4.0"
+git init
+
+STEP 3: Add Files
+-----------------
+git add .
+git status
+# Check that venv/, node_modules/, db.sqlite3 are NOT listed
+
+STEP 4: Commit
+--------------
+git commit -m "Initial commit: Climate Data Extraction App"
+
+STEP 5: Connect to GitHub
+--------------------------
+# Replace YOUR-USERNAME and YOUR-REPO
+git remote add origin https://github.com/YOUR-USERNAME/YOUR-REPO.git
+
+STEP 6: Push
+------------
+git branch -M main
+git push -u origin main
+
+DONE! ✅
+--------
+Your code is now on GitHub!
+
+DAILY WORKFLOW:
+---------------
+# After making changes:
+git add .
+git commit -m "Description of changes"
+git push origin main
+
+SECURITY CHECKLIST:
+-------------------
+Before pushing, verify:
+□ .gitignore file exists
+□ No API keys in code (search for "sk-")
+□ No passwords
+□ venv/ folder excluded
+□ node_modules/ excluded
+□ db.sqlite3 excluded
+
+TROUBLESHOOTING:
+----------------
+Error: "remote origin already exists"
+→ git remote remove origin
+→ Then try Step 5 again
+
+Error: "failed to push"
+→ git pull origin main --allow-unrelated-histories
+→ git push origin main
+
+Error: "Permission denied"
+→ Use Personal Access Token from:
+  https://github.com/settings/tokens
+
+WHAT'S PROTECTED:
+-----------------
+✅ API keys (via .gitignore)
+✅ Virtual environment (venv/)
+✅ Node modules (node_modules/)
+✅ Database (db.sqlite3)
+✅ Log files (*.log)
+✅ Temporary files
+
+WHAT'S INCLUDED:
+----------------
+✅ Source code (.py, .jsx, .js)
+✅ Configuration files
+✅ Documentation
+✅ Templates
+✅ Static files
+
+For detailed guide, see: PUSH_TO_GITHUB.md

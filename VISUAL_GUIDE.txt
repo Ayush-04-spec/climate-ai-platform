@@ -1,0 +1,141 @@
+============================================================
+🎨 VISUAL GUIDE - WHAT YOU'LL SEE
+============================================================
+
+CURRENT STATE:
+============================================================
+
+Terminal Window (Django Backend):
+┌─────────────────────────────────────────────────────────┐
+│ PS C:\...\Climate-Data-Extraction-users-app>            │
+│                                                         │
+│ Django version 4.2.16, using settings...               │
+│ Starting development server at http://127.0.0.1:8000/  │
+│ Quit the server with CTRL-BREAK.                       │
+│ [12/Mar/2026 19:50:27] "GET / HTTP/1.1" 200 18324     │
+│                                                         │
+│ ✅ BACKEND RUNNING                                      │
+└─────────────────────────────────────────────────────────┘
+
+============================================================
+
+AFTER RUNNING FRONTEND COMMANDS:
+============================================================
+
+Terminal Window (React Frontend):
+┌─────────────────────────────────────────────────────────┐
+│ PS C:\...\HackOverflow 4.0>                            │
+│                                                         │
+│ > react-app@1.0.0 dev                                  │
+│ > vite                                                  │
+│                                                         │
+│   VITE v5.0.0  ready in 523 ms                         │
+│                                                         │
+│   ➜  Local:   http://localhost:5173/                   │
+│   ➜  Network: use --host to expose                     │
+│   ➜  press h + enter to show help                      │
+│                                                         │
+│ ✅ FRONTEND RUNNING                                     │
+└─────────────────────────────────────────────────────────┘
+
+============================================================
+
+BROWSER VIEW (http://localhost:5173):
+============================================================
+
+┌─────────────────────────────────────────────────────────┐
+│  🌍 Climora - Climate Advisor AI                       │
+├─────────────────────────────────────────────────────────┤
+│                                                         │
+│  📍 Location Input:                                     │
+│  ┌─────────────┐  ┌─────────────┐                     │
+│  │ Latitude    │  │ Longitude   │                     │
+│  │ 40.7128     │  │ -74.0060    │                     │
+│  └─────────────┘  └─────────────┘                     │
+│                                                         │
+│  📅 Date Range:                                         │
+│  ┌─────────────┐  ┌─────────────┐                     │
+│  │ Start Date  │  │ End Date    │                     │
+│  │ 2000-01-01  │  │ 2020-12-31  │                     │
+│  └─────────────┘  └─────────────┘                     │
+│                                                         │
+│  [ Fetch Climate Data ]                                │
+│                                                         │
+│  ┌─────────────────────────────────────────────────┐  │
+│  │         🗺️  Interactive Map                     │  │
+│  │                                                  │  │
+│  │         (Click to select location)              │  │
+│  │                                                  │  │
+│  └─────────────────────────────────────────────────┘  │
+│                                                         │
+│  📊 Climate Data Visualization                         │
+│  ┌─────────────────────────────────────────────────┐  │
+│  │  Temperature | Precipitation | Wind Speed       │  │
+│  │  [Chart displays here after fetching data]      │  │
+│  └─────────────────────────────────────────────────┘  │
+│                                                         │
+│                                          ┌──────────┐  │
+│                                          │    🤖    │  │
+│                                          │ Chatbot  │  │
+│                                          └──────────┘  │
+└─────────────────────────────────────────────────────────┘
+
+============================================================
+
+CHATBOT WINDOW (After clicking 🤖):
+============================================================
+
+┌─────────────────────────────────────────────────────────┐
+│  🤖 Climate Advisor AI                          [X]     │
+├─────────────────────────────────────────────────────────┤
+│                                                         │
+│  Select User Type:                                      │
+│  [ Farmer ] [ Architect ] [ Urban Planner ] [ Researcher ]
+│                                                         │
+│  ┌─────────────────────────────────────────────────┐  │
+│  │ 🤖 Bot: Hello! I'm your Climate Advisor AI.    │  │
+│  │         How can I help you today?               │  │
+│  └─────────────────────────────────────────────────┘  │
+│                                                         │
+│  ┌─────────────────────────────────────────────────┐  │
+│  │ 👤 You: What's the temperature trend?          │  │
+│  └─────────────────────────────────────────────────┘  │
+│                                                         │
+│  ┌─────────────────────────────────────────────────┐  │
+│  │ 🤖 Bot: Based on the climate data for          │  │
+│  │         40.7128°N, -74.0060°E (New York),      │  │
+│  │         the temperature shows an increasing     │  │
+│  │         trend over the past 20 years...        │  │
+│  └─────────────────────────────────────────────────┘  │
+│                                                         │
+├─────────────────────────────────────────────────────────┤
+│  Type your message...                    [Send]        │
+└─────────────────────────────────────────────────────────┘
+
+============================================================
+
+WHAT HAPPENS WHEN YOU ASK A QUESTION:
+============================================================
+
+1. You type: "Is there flood risk here?"
+2. Frontend sends to: http://127.0.0.1:8000/api/chatbot/chat/
+3. Backend analyzes climate data
+4. Backend sends to OpenAI GPT
+5. OpenAI generates intelligent response
+6. Backend returns to frontend
+7. Chatbot displays: "Based on precipitation patterns..."
+
+============================================================
+
+SUCCESS INDICATORS:
+============================================================
+
+✅ Both terminal windows show servers running
+✅ Browser loads http://localhost:5173 without errors
+✅ You can enter coordinates and dates
+✅ "Fetch Climate Data" button works
+✅ Chatbot icon appears in bottom right
+✅ Chatbot opens when clicked
+✅ Chatbot responds to your questions
+
+============================================================

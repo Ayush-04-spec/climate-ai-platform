@@ -1,0 +1,221 @@
+============================================================
+🗺️ INTERACTIVE MAP FEATURES GUIDE
+============================================================
+
+VISUAL LAYOUT:
+============================================================
+
+┌─────────────────────────────────────────────────────────┐
+│  Select Location & Climate Variable                    │
+├─────────────────────────────────────────────────────────┤
+│                                                         │
+│  [📍 Point Selection] [⬡ Polygon Selection]            │
+│                                                         │
+│  ┌─────────────────────────────────────────────────┐  │
+│  │                                                  │  │
+│  │         🗺️  INTERACTIVE LEAFLET MAP             │  │
+│  │                                                  │  │
+│  │         (Click to select location)              │  │
+│  │         (Zoom with mouse wheel)                 │  │
+│  │         (Pan by dragging)                       │  │
+│  │                                                  │  │
+│  │         📍 ← Marker appears when you click      │  │
+│  │                                                  │  │
+│  └─────────────────────────────────────────────────┘  │
+│                                                         │
+│  🖱️ Click anywhere on the map to select a point       │
+│                                                         │
+│  ┌──────────┐  ┌──────────┐  ┌──────────┐            │
+│  │ Mode     │  │ Latitude │  │ Longitude│            │
+│  │ Point ▼  │  │ 28.6139  │  │ 77.2090  │            │
+│  └──────────┘  └──────────┘  └──────────┘            │
+│                                                         │
+│  ┌──────────┐  ┌──────────┐  ┌──────────┐            │
+│  │ Variable │  │ Start    │  │ End Date │            │
+│  │ Temp ▼   │  │ Date     │  │          │            │
+│  └──────────┘  └──────────┘  └──────────┘            │
+│                                                         │
+│  [        Fetch Climate Data        ]                  │
+│                                                         │
+└─────────────────────────────────────────────────────────┘
+
+============================================================
+POINT SELECTION MODE:
+============================================================
+
+Step 1: Click "📍 Point Selection" button
+Step 2: Click anywhere on the map
+Step 3: See blue marker appear
+Step 4: Coordinates auto-fill in inputs
+
+Visual Feedback:
+┌─────────────────────────────────────┐
+│                                     │
+│              📍                     │
+│         (Blue Marker)               │
+│                                     │
+│  Popup shows:                       │
+│  Selected Location                  │
+│  Lat: 28.6139                       │
+│  Lng: 77.2090                       │
+│                                     │
+└─────────────────────────────────────┘
+
+============================================================
+POLYGON SELECTION MODE:
+============================================================
+
+Step 1: Click "⬡ Polygon Selection" button
+Step 2: Click first point on map
+Step 3: Click second point
+Step 4: Click third point (polygon starts forming)
+Step 5: Click more points to expand area
+Step 6: Click "🗑️ Clear Polygon" to reset
+
+Visual Feedback:
+┌─────────────────────────────────────┐
+│                                     │
+│         ●────────●                  │
+│         │        │                  │
+│         │  Area  │                  │
+│         │        │                  │
+│         ●────────●                  │
+│    (Blue Polygon)                   │
+│                                     │
+│  Popup shows:                       │
+│  Polygon Area                       │
+│  4 points selected                  │
+│                                     │
+└─────────────────────────────────────┘
+
+============================================================
+MAP CONTROLS:
+============================================================
+
+Zoom In/Out:
+- Mouse wheel scroll
+- + / - buttons on map
+
+Pan:
+- Click and drag map
+- Arrow keys (if map is focused)
+
+Reset View:
+- Refresh page
+- Or zoom out manually
+
+============================================================
+COORDINATE FORMATS:
+============================================================
+
+POINT MODE:
+Input Fields:
+┌──────────────┐  ┌──────────────┐
+│ Latitude     │  │ Longitude    │
+│ 28.6139      │  │ 77.2090      │
+└──────────────┘  └──────────────┘
+
+Sent to Backend:
+lat=28.6139&lon=77.2090
+
+POLYGON MODE:
+Input Field:
+┌────────────────────────────────────────────────┐
+│ Polygon Coordinates                            │
+│ 28.6139,77.2090;28.7139,77.3090;28.8139,77... │
+└────────────────────────────────────────────────┘
+
+Sent to Backend:
+coordinates=28.6139,77.2090;28.7139,77.3090;...
+
+============================================================
+BUTTON STATES:
+============================================================
+
+ACTIVE MODE:
+[📍 Point Selection]  ← Blue border, highlighted
+[⬡ Polygon Selection]
+
+INACTIVE MODE:
+[📍 Point Selection]
+[⬡ Polygon Selection] ← Gray, not highlighted
+
+WITH POLYGON DRAWN:
+[📍 Point Selection]
+[⬡ Polygon Selection]
+[🗑️ Clear Polygon (4 points)] ← Red button appears
+
+============================================================
+USER INTERACTIONS:
+============================================================
+
+1. SELECT MODE
+   Click: [📍 Point Selection]
+   Result: Point mode activated
+
+2. CLICK MAP
+   Click: Anywhere on map
+   Result: Marker appears, coordinates update
+
+3. SWITCH MODE
+   Click: [⬡ Polygon Selection]
+   Result: Polygon mode activated, marker removed
+
+4. DRAW POLYGON
+   Click: Point 1 on map
+   Click: Point 2 on map
+   Click: Point 3 on map
+   Result: Polygon forms, coordinates update
+
+5. CLEAR POLYGON
+   Click: [🗑️ Clear Polygon]
+   Result: Polygon removed, ready to draw new one
+
+6. FETCH DATA
+   Click: [Fetch Climate Data]
+   Result: API call with selected coordinates
+
+============================================================
+VISUAL INDICATORS:
+============================================================
+
+✅ Blue Marker = Selected point
+✅ Blue Polygon = Selected area
+✅ Blue Border = Active mode
+✅ Red Button = Clear polygon
+✅ Crosshair Cursor = Map is clickable
+✅ Popup = Location info
+
+============================================================
+EXAMPLE WORKFLOW:
+============================================================
+
+SCENARIO 1: Get data for New Delhi
+1. Click "📍 Point Selection"
+2. Click on New Delhi on map
+3. See: Lat: 28.6139, Lon: 77.2090
+4. Select variable: Temperature
+5. Click "Fetch Climate Data"
+6. View results in chart
+
+SCENARIO 2: Get data for a region
+1. Click "⬡ Polygon Selection"
+2. Click 4 corners around a region
+3. See polygon form
+4. See coordinates: 28.6,77.2;28.7,77.3;...
+5. Select variable: Precipitation
+6. Click "Fetch Climate Data"
+7. View aggregated results
+
+============================================================
+TIPS:
+============================================================
+
+✅ Zoom in for precise point selection
+✅ Use polygon for regional analysis
+✅ Clear polygon to start over
+✅ Manual entry still works in Point mode
+✅ Map remembers your last zoom level
+✅ Coordinates update in real-time
+
+============================================================

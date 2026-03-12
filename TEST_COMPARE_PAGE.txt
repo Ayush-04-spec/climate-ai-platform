@@ -1,0 +1,85 @@
+🚀 QUICK TEST - COMPARE PAGE
+=============================
+
+⚡ FASTEST WAY TO TEST:
+-----------------------
+
+1. START FRONTEND:
+cd Frontend/Climora/Climora
+npm run dev
+
+2. OPEN BROWSER:
+http://localhost:5173/compare
+
+3. TEST COMPARISON:
+
+   LOCATION 1 (Delhi):
+   - Click on first map around India
+   - Or enter: Lat: 28.6139, Lon: 77.2090
+   - Click "Fetch Location 1"
+   - See BLUE line appear
+
+   LOCATION 2 (Mumbai):
+   - Click on second map around India coast
+   - Or enter: Lat: 19.0760, Lon: 72.8777
+   - Click "Fetch Location 2"
+   - See RED line appear
+
+   RESULT:
+   ✓ Both lines visible on same chart
+   ✓ Blue line = Delhi (continental)
+   ✓ Red line = Mumbai (coastal)
+   ✓ Compare temperature patterns!
+
+4. TRY DIFFERENT VARIABLES:
+   - Change to "Precipitation"
+   - Click "Fetch Both Locations"
+   - See rainfall comparison
+
+5. TRY DIFFERENT LOCATIONS:
+   - New York vs Los Angeles
+   - London vs Paris
+   - Tokyo vs Beijing
+   - Any two locations!
+
+✅ SUCCESS INDICATORS:
+----------------------
+✓ Two maps visible side-by-side
+✓ Can click on each map independently
+✓ Blue line for Location 1
+✓ Red line for Location 2
+✓ Both lines on same chart
+✓ Legend shows coordinates
+✓ Can fetch individually or together
+
+📊 WHAT TO LOOK FOR:
+--------------------
+✓ Lines have different patterns
+✓ Colors are distinct (blue vs red)
+✓ Scale fits both datasets
+✓ Legend identifies each location
+✓ Chart updates when fetching new data
+
+🎯 EXAMPLE TEST SEQUENCE:
+--------------------------
+1. Navigate to Compare page
+2. Click first map → Select Delhi area
+3. Click "Fetch Location 1" → Blue line appears
+4. Click second map → Select Mumbai area
+5. Click "Fetch Location 2" → Red line appears
+6. Compare the patterns!
+7. Change variable to Precipitation
+8. Click "Fetch Both Locations"
+9. See rainfall comparison
+10. Success! ✅
+
+⏱️ TOTAL TEST TIME: 3 minutes
+🎯 GOAL: See two overlaid lines on one chart
+✅ STATUS: Ready to test!
+
+TIPS:
+-----
+- Choose locations far apart for visible differences
+- Use same time period for fair comparison
+- Try different variables (temp, precip, wind)
+- Legend shows which line is which location

@@ -1,0 +1,40 @@
+============================================================
+COPY AND PASTE THIS COMMAND IN YOUR POWERSHELL
+============================================================
+
+You are currently here:
+PS C:\Users\ayush\OneDrive\Desktop\HackOverflow 4.0\Climate-Data-Extraction-users-app\Climate-Data-Extraction-users-app>
+
+STEP 1: Go back to root directory
+----------------------------------
+cd ..\..
+
+STEP 2: Start the frontend
+---------------------------
+.\START_FRONTEND_FROM_ROOT.bat
+
+============================================================
+OR DO IT IN ONE LINE:
+============================================================
+
+cd ..\.. ; .\START_FRONTEND_FROM_ROOT.bat
+
+============================================================
+WHAT YOU'LL SEE:
+============================================================
+
+1. "Installing dependencies..." (takes 1-2 minutes)
+2. "VITE v5.x.x ready in xxx ms"
+3. "Local: http://localhost:5173/"
+4. "Network: use --host to expose"
+
+Then open your browser to: http://localhost:5173
+
+============================================================
+BOTH SERVERS RUNNING:
+============================================================
+
+✅ Backend: http://127.0.0.1:8000/ (ALREADY RUNNING)
+⏳ Frontend: http://localhost:5173 (STARTING NOW)
+
+============================================================

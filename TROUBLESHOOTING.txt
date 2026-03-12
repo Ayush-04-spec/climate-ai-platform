@@ -1,0 +1,141 @@
+============================================================
+🔧 TROUBLESHOOTING GUIDE
+============================================================
+
+PROBLEM 1: "cd: A positional parameter cannot be found"
+============================================================
+CAUSE: PowerShell doesn't handle spaces in paths without quotes
+
+SOLUTION:
+cd "C:\Users\ayush\OneDrive\Desktop\HackOverflow 4.0\Frontend\Climora\Climora"
+
+OR use the provided scripts:
+.\START_FRONTEND_FROM_ROOT.bat
+
+============================================================
+PROBLEM 2: "npm not found" or "npm is not recognized"
+============================================================
+CAUSE: Node.js is not installed or not in PATH
+
+SOLUTION:
+1. Install Node.js from https://nodejs.org/
+2. Download the LTS version (recommended)
+3. Restart PowerShell after installation
+4. Verify: npm --version
+
+============================================================
+PROBLEM 3: "Port 5173 is already in use"
+============================================================
+CAUSE: Another Vite server is running
+
+SOLUTION:
+1. Close other terminal windows running Vite
+2. Or Vite will automatically use port 5174
+3. Update browser URL to the new port shown
+
+============================================================
+PROBLEM 4: "Cannot load module" or "Execution Policy"
+============================================================
+CAUSE: PowerShell execution policy restrictions
+
+SOLUTION:
+Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
+
+Then run the script again
+
+============================================================
+PROBLEM 5: Frontend shows "Network Error" or "CORS Error"
+============================================================
+CAUSE: Backend not running or CORS misconfigured
+
+SOLUTION:
+1. Verify backend is running: http://127.0.0.1:8000/
+2. Check Django console for errors
+3. Restart backend if needed:
+   cd Climate-Data-Extraction-users-app\Climate-Data-Extraction-users-app
+   .\FIX_AND_START.bat
+
+============================================================
+PROBLEM 6: Chatbot not responding
+============================================================
+CAUSE: OpenAI API key not configured
+
+SOLUTION:
+1. Check llm_service_enhanced.py has API key
+2. Or set environment variable:
+   $env:OPENAI_API_KEY="your-key-here"
+3. Restart Django server
+
+============================================================
+PROBLEM 7: "Module not found" errors in Django
+============================================================
+CAUSE: Virtual environment not activated or dependencies missing
+
+SOLUTION:
+Use the FIX_AND_START.bat script:
+cd Climate-Data-Extraction-users-app\Climate-Data-Extraction-users-app
+.\FIX_AND_START.bat
+
+This automatically:
+- Activates venv
+- Installs dependencies
+- Starts server
+
+============================================================
+PROBLEM 8: npm install takes too long or fails
+============================================================
+CAUSE: Network issues or npm cache problems
+
+SOLUTION:
+1. Clear npm cache: npm cache clean --force
+2. Delete node_modules: Remove-Item -Recurse -Force node_modules
+3. Delete package-lock.json: Remove-Item package-lock.json
+4. Run again: npm install
+
+============================================================
+PROBLEM 9: Chatbot shows empty responses
+============================================================
+CAUSE: Climate data not loaded or API error
+
+SOLUTION:
+1. Check Django console for errors
+2. Verify climate data files exist
+3. Check OpenAI API key is valid
+4. Look for error messages in browser console (F12)
+
+============================================================
+PROBLEM 10: Can't enter coordinates in frontend
+============================================================
+CAUSE: Input fields not properly connected
+
+SOLUTION:
+1. Refresh browser page
+2. Check browser console for JavaScript errors (F12)
+3. Verify both servers are running
+4. Clear browser cache
+
+============================================================
+GETTING MORE HELP:
+============================================================
+
+1. Check Django console for backend errors
+2. Check browser console (F12) for frontend errors
+3. Read the documentation files:
+   - README_START_SERVERS.md
+   - INTEGRATION_STATUS.txt
+   - ARCHITECTURE.txt
+
+============================================================
+VERIFICATION CHECKLIST:
+============================================================
+
+□ Node.js installed (npm --version works)
+□ Python installed (python --version works)
+□ Django backend running on http://127.0.0.1:8000/
+□ React frontend running on http://localhost:5173
+□ Browser can access both URLs
+□ No CORS errors in browser console
+□ OpenAI API key configured
+□ Climate data files present
+
+============================================================

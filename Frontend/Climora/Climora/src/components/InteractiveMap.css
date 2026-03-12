@@ -1,0 +1,54 @@
+.interactive-map-wrapper {
+  width: 100%;
+  margin: 1rem 0;
+}
+
+.map-controls {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1rem;
+  flex-wrap: wrap;
+}
+
+.map-mode-btn {
+  padding: 0.75rem 1.5rem;
+  background: rgba(255, 255, 255, 0.1);
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  border-radius: 0.5rem;
+  color: white;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.map-mode-btn:hover {
+  background: rgba(255, 255, 255, 0.2);
+  border-color: rgba(255, 255, 255, 0.5);
+}
+
+.map-mode-btn.active {
+  background: rgba(91, 141, 239, 0.3);
+  border-color: #5B8DEF;
+}
+
+.map-mode-btn.clear-btn {
+  background: rgba(239, 91, 91, 0.2);
+  border-color: rgba(239, 91, 91, 0.5);
+}
+
+.map-mode-btn.clear-btn:hover {
+  background: rgba(239, 91, 91, 0.3);
+}
+
+.map-info {
+  margin-top: 0.5rem;
+  padding: 0.75rem;
+  background: rgba(91, 141, 239, 0.1);
+  border-radius: 0.5rem;
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 0.9rem;
+}
+
+.map-info p {
+  margin: 0;
+}

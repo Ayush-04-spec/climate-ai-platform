@@ -1,0 +1,62 @@
+============================================================
+⚠️ IMPORTANT: RESTART BACKEND TO APPLY FIXES
+============================================================
+
+I've fixed the connection issues, but you need to restart
+the Django backend for the changes to take effect.
+
+============================================================
+HOW TO RESTART:
+============================================================
+
+STEP 1: Stop Current Backend
+------------------------------------------------------------
+In the Django terminal window, press:
+Ctrl + C
+
+(or Ctrl + Break if Ctrl+C doesn't work)
+
+STEP 2: Restart Backend
+------------------------------------------------------------
+Run this command:
+.\FIX_AND_START.bat
+
+Or manually:
+venv\Scripts\activate
+python manage.py runserver
+
+============================================================
+WHAT WAS FIXED:
+============================================================
+
+✅ Removed login requirement - no authentication needed
+✅ Fixed API endpoint URLs (added trailing slashes)
+✅ Dashboard now shows REAL data instead of dummy data
+✅ Map is clickable to set coordinates
+✅ Stats update with actual climate data
+✅ Better error handling and logging
+
+============================================================
+AFTER RESTARTING:
+============================================================
+
+1. Backend will be on: http://127.0.0.1:8000/
+2. Go to frontend: http://localhost:5173
+3. Refresh browser (Ctrl + R)
+4. Enter coordinates: 28.6139, 77.2090
+5. Click "Fetch Climate Data"
+6. Watch stats update with REAL data!
+
+============================================================
+CHECK IF IT WORKS:
+============================================================
+
+Open browser console (F12) and look for:
+✅ "Fetching climate data..."
+✅ "Climate data received: [...]"
+✅ NO CORS errors
+✅ NO 403/401 errors
+
+Stats should show real numbers, not 32, 05, 251
+
+============================================================

@@ -1,0 +1,183 @@
+============================================================
+🗺️ LEAFLET INTERACTIVE MAP - SETUP INSTRUCTIONS
+============================================================
+
+I've integrated Leaflet for fully interactive map functionality!
+
+============================================================
+WHAT YOU GET:
+============================================================
+
+✅ Click on map to select location (Point mode)
+✅ Click multiple points to draw polygon (Polygon mode)
+✅ Automatic latitude/longitude updates
+✅ Visual markers and polygon overlays
+✅ Switch between Point and Polygon modes
+✅ Clear polygon and start over
+✅ Manual coordinate entry still works
+✅ Fully styled to match Climora theme
+
+============================================================
+INSTALLATION (3 STEPS):
+============================================================
+
+STEP 1: Stop Frontend Server
+------------------------------------------------------------
+In the frontend terminal, press: Ctrl + C
+
+STEP 2: Install Dependencies
+------------------------------------------------------------
+Run this command:
+.\INSTALL_LEAFLET.bat
+
+Or manually:
+cd Frontend\Climora\Climora
+npm install
+
+This installs:
+- leaflet (map library)
+- react-leaflet (React components)
+
+STEP 3: Restart Frontend
+------------------------------------------------------------
+npm run dev
+
+Then open: http://localhost:5173
+
+============================================================
+HOW TO USE:
+============================================================
+
+POINT SELECTION MODE:
+------------------------------------------------------------
+1. Select "📍 Point (Single Location)" button
+2. Click anywhere on the map
+3. Latitude and longitude auto-fill
+4. Blue marker appears at selected point
+5. Click "Fetch Climate Data"
+
+POLYGON SELECTION MODE:
+------------------------------------------------------------
+1. Select "⬡ Polygon (Area)" button
+2. Click multiple points on the map (at least 3)
+3. Blue polygon appears connecting your points
+4. Coordinates show in the input field
+5. Click "🗑️ Clear Polygon" to start over
+6. Click "Fetch Climate Data" to get area data
+
+MANUAL ENTRY:
+------------------------------------------------------------
+- You can still type coordinates manually
+- Works in Point mode only
+- Map marker updates when you enter coordinates
+
+============================================================
+FEATURES:
+============================================================
+
+✅ Real-time coordinate updates
+✅ Visual feedback (markers, polygons)
+✅ Mode switching (Point/Polygon)
+✅ Clear polygon functionality
+✅ Zoom and pan controls
+✅ OpenStreetMap tiles
+✅ Responsive design
+✅ Glass-morphism styling
+
+============================================================
+BACKEND SUPPORT:
+============================================================
+
+The backend already supports both modes:
+
+Point Mode:
+- Sends: lat=28.6139&lon=77.2090
+
+Polygon Mode:
+- Sends: coordinates=28.6139,77.2090;28.7139,77.3090;...
+
+No backend changes needed!
+
+============================================================
+WHAT TO EXPECT:
+============================================================
+
+BEFORE:
+❌ Embedded iframe map (not clickable)
+❌ No visual feedback
+❌ Manual coordinate entry only
+
+AFTER:
+✅ Fully interactive Leaflet map
+✅ Click to select points
+✅ Draw polygons
+✅ Visual markers and overlays
+✅ Smooth animations
+
+============================================================
+TESTING:
+============================================================
+
+1. Open http://localhost:5173
+2. You should see an interactive map with controls
+3. Try Point mode:
+   - Click on India
+   - See coordinates update
+   - See blue marker appear
+4. Try Polygon mode:
+   - Click 4-5 points
+   - See polygon form
+   - Click "Clear Polygon"
+5. Fetch data with both modes
+
+============================================================
+TROUBLESHOOTING:
+============================================================
+
+Map doesn't load:
+- Check internet connection (tiles from OpenStreetMap)
+- Check browser console (F12) for errors
+- Make sure npm install completed
+
+"Module not found" error:
+- Run: npm install
+- Make sure you're in Frontend/Climora/Climora directory
+
+Map is blank:
+- Wait a few seconds for tiles to load
+- Check internet connection
+- Try refreshing browser
+
+Markers don't show:
+- Marker icons load from CDN
+- Should appear automatically
+- Check browser console for 404 errors
+
+============================================================
+FILES CREATED:
+============================================================
+
+✅ Frontend/Climora/Climora/src/components/InteractiveMap.jsx
+✅ Frontend/Climora/Climora/src/components/InteractiveMap.css
+✅ LEAFLET_INTEGRATION.md (detailed guide)
+✅ INSTALL_LEAFLET.bat (installation script)
+
+FILES MODIFIED:
+✅ Frontend/Climora/Climora/package.json (dependencies)
+✅ Frontend/Climora/Climora/src/pages/Dashboard.jsx (map integration)
+✅ Frontend/Climora/Climora/src/pages/Dashboard.css (styling)
+
+============================================================
+NEXT STEPS:
+============================================================
+
+1. Run: .\INSTALL_LEAFLET.bat
+2. Wait for installation to complete
+3. Start frontend: npm run dev
+4. Open: http://localhost:5173
+5. Test the interactive map!
+6. Try both Point and Polygon modes
+7. Fetch climate data
+8. Use chatbot with selected locations
+
+============================================================

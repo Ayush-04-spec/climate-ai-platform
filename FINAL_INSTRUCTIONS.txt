@@ -1,0 +1,78 @@
+============================================================
+🎯 FINAL INSTRUCTIONS - START YOUR FRONTEND NOW
+============================================================
+
+YOU ARE HERE:
+PS C:\Users\ayush\OneDrive\Desktop\HackOverflow 4.0\Climate-Data-Extraction-users-app\Climate-Data-Extraction-users-app>
+
+BACKEND STATUS: ✅ RUNNING on http://127.0.0.1:8000/
+
+============================================================
+COPY AND PASTE THESE COMMANDS:
+============================================================
+
+cd ..\..
+.\START_FRONTEND_FROM_ROOT.bat
+
+============================================================
+THAT'S IT! 
+============================================================
+
+The script will:
+1. Navigate to Frontend/Climora/Climora
+2. Install npm dependencies
+3. Start Vite dev server on http://localhost:5173
+
+Wait for: "Local: http://localhost:5173/"
+Then open: http://localhost:5173 in your browser
+
+============================================================
+WHAT YOU'LL SEE IN THE APP:
+============================================================
+
+1. Climora Dashboard with map
+2. Input fields for:
+   - Latitude (e.g., 40.7128)
+   - Longitude (e.g., -74.0060)
+   - Start Date
+   - End Date
+3. "Fetch Climate Data" button
+4. Chatbot icon (🤖) in bottom right corner
+
+============================================================
+HOW TO USE THE CHATBOT:
+============================================================
+
+1. Enter coordinates and dates
+2. Click "Fetch Climate Data"
+3. Click the 🤖 icon
+4. Select user type (Farmer/Architect/Urban Planner/Researcher)
+5. Ask questions like:
+   - "What's the temperature trend?"
+   - "Is there flood risk?"
+   - "What should I know about this location?"
+   - "Analyze the climate data"
+
+The chatbot uses OpenAI to give you intelligent, context-aware
+responses based on the actual climate data for your location!
+
+============================================================
+BOTH SERVERS RUNNING:
+============================================================
+
+Terminal 1: Django Backend ✅
+http://127.0.0.1:8000/
+
+Terminal 2: React Frontend (starting now)
+http://localhost:5173
+
+============================================================
+IF YOU NEED HELP:
+============================================================
+
+Read these files:
+- README_START_SERVERS.md (Quick start guide)
+- INTEGRATION_STATUS.txt (What's been built)
+- HOW_TO_START.txt (Detailed instructions)
+
+============================================================

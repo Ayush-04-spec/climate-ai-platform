@@ -1,0 +1,80 @@
+============================================================
+🚀 START THE FRONTEND NOW - SIMPLE INSTRUCTIONS
+============================================================
+
+YOUR CURRENT STATUS:
+✅ Django Backend is RUNNING on http://127.0.0.1:8000/
+✅ You are in: C:\Users\ayush\OneDrive\Desktop\HackOverflow 4.0
+
+============================================================
+EASIEST WAY - Run this command in PowerShell:
+============================================================
+
+.\START_FRONTEND_FROM_ROOT.bat
+
+That's it! This will:
+1. Navigate to the frontend folder
+2. Install dependencies
+3. Start the server on http://localhost:5173
+
+============================================================
+ALTERNATIVE - If .bat doesn't work, use PowerShell script:
+============================================================
+
+powershell -ExecutionPolicy Bypass -File .\START_FRONTEND_SIMPLE.ps1
+
+============================================================
+WHAT HAPPENS NEXT:
+============================================================
+
+1. npm will install dependencies (takes 1-2 minutes first time)
+2. Vite dev server will start
+3. You'll see: "Local: http://localhost:5173"
+4. Open your browser to: http://localhost:5173
+
+============================================================
+TESTING THE INTEGRATION:
+============================================================
+
+Once both servers are running:
+
+1. Go to http://localhost:5173 in your browser
+2. You'll see the Climora dashboard
+3. Enter coordinates:
+   - Latitude: 40.7128 (New York example)
+   - Longitude: -74.0060
+4. Select date range
+5. Click "Fetch Climate Data"
+6. Click the chatbot icon (🤖) in bottom right
+7. Ask questions like:
+   - "What's the temperature trend?"
+   - "Is there flood risk?"
+   - "What crops should I plant?"
+
+============================================================
+IF YOU SEE ERRORS:
+============================================================
+
+"npm not found":
+- Install Node.js from https://nodejs.org/
+- Restart PowerShell
+
+"Port already in use":
+- Close other dev servers
+- Or Vite will use next available port
+
+"Cannot load module":
+- Run: Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
+- Then try again
+
+============================================================
+BOTH SERVERS MUST BE RUNNING:
+============================================================
+
+Terminal 1: Django Backend (ALREADY RUNNING ✅)
+- http://127.0.0.1:8000/
+
+Terminal 2: React Frontend (START NOW)
+- http://localhost:5173
+
+============================================================

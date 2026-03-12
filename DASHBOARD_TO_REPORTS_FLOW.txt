@@ -1,0 +1,171 @@
+============================================================
+DASHBOARD TO REPORTS - USER FLOW
+============================================================
+
+STEP-BY-STEP WORKFLOW:
+============================================================
+
+STEP 1: Dashboard - Select Location
+------------------------------------------------------------
+[Dashboard Page]
+┌─────────────────────────────────────────────────────────┐
+│  Interactive Map                                        │
+│  ┌─────────────────────────────────────────────────┐  │
+│  │                                                  │  │
+│  │         Click on map to select location         │  │
+│  │                   OR                             │  │
+│  │         Enter coordinates manually               │  │
+│  │                                                  │  │
+│  └─────────────────────────────────────────────────┘  │
+│                                                         │
+│  Latitude:  [28.6139]                                  │
+│  Longitude: [77.2090]                                  │
+│  Variable:  [Temperature ▼]                            │
+│  Start:     [2000-01-01]                               │
+│  End:       [2020-12-31]                               │
+└─────────────────────────────────────────────────────────┘
+
+STEP 2: Dashboard - Fetch Data
+------------------------------------------------------------
+[Dashboard Page]
+┌─────────────────────────────────────────────────────────┐
+│  [Fetch Climate Data]  ← Click this button             │
+│                                                         │
+│  Loading... (data fetches from backend)                │
+│                                                         │
+│  Chart appears with climate data visualization          │
+└─────────────────────────────────────────────────────────┘
+
+STEP 3: Dashboard - Navigate to Reports
+------------------------------------------------------------
+[Dashboard Page]
+┌─────────────────────────────────────────────────────────┐
+│  Chart showing climate data                             │
+│                                                         │
+│  [Generate Reports with this Data]  ← NEW BUTTON       │
+│                                                         │
+│  Click to go to Reports page with data pre-filled       │
+└─────────────────────────────────────────────────────────┘
+
+STEP 4: Reports Page - Pre-filled Data
+------------------------------------------------------------
+[Reports Page]
+┌─────────────────────────────────────────────────────────┐
+│  Climate Data Reports                                   │
+│  Generate comprehensive climate analysis reports        │
+│                                                         │
+│  [Using coordinates from Dashboard: 28.6139, 77.2090]  │
+│  ↑ Confirmation message                                 │
+│                                                         │
+│  Report Configuration                                   │
+│  Latitude:  [28.6139]  ← Pre-filled from Dashboard     │
+│  Longitude: [77.2090]  ← Pre-filled from Dashboard     │
+│  Variable:  [Temperature ▼]  ← Pre-filled              │
+│  Start:     [2000-01-01]  ← Pre-filled                 │
+│  End:       [2020-12-31]  ← Pre-filled                 │
+│                                                         │
+│  (All fields are editable if you want to change them)  │
+└─────────────────────────────────────────────────────────┘
+
+STEP 5: Reports Page - Generate Report
+------------------------------------------------------------
+[Reports Page]
+┌─────────────────────────────────────────────────────────┐
+│  [Generate Full Report (CSV + Analysis)]               │
+│  [Generate CSV Only]                                    │
+│  [Generate Analysis Report Only]                        │
+│                                                         │
+│  Click any button to generate reports                   │
+└─────────────────────────────────────────────────────────┘
+
+STEP 6: Reports Page - View Results
+------------------------------------------------------------
+[Reports Page]
+┌─────────────────────────────────────────────────────────┐
+│  Generated Files                                        │
+│  ┌─────────────────────────────────────────────────┐  │
+│  │ [CSV] climate_tas_20260312.csv    [Download]   │  │
+│  │ [REPORT] climate_tas_report.txt   [Download]   │  │
+│  └─────────────────────────────────────────────────┘  │
+│                                                         │
+│  Statistical Summary                                    │
+│  ┌────────┐ ┌────────┐ ┌────────┐                    │
+│  │ Mean   │ │ Median │ │ Std Dev│                    │
+│  │ 22.45  │ │ 22.10  │ │ 5.32   │                    │
+│  └────────┘ └────────┘ └────────┘                    │
+│                                                         │
+│  Key Insights                                           │
+│  1. Average Temperature: 22.45 °C                      │
+│  2. Range: 10.20 to 38.50 °C                          │
+│  3. Trend: INCREASING pattern detected                 │
+└─────────────────────────────────────────────────────────┘
+
+============================================================
+ALTERNATIVE FLOW (Direct to Reports):
+============================================================
+
+STEP 1: Click "Reports" in Navigation
+------------------------------------------------------------
+[Navigation Bar]
+[Home] [Dashboard] [Reports] ← Click here
+
+STEP 2: Enter Data Manually
+------------------------------------------------------------
+[Reports Page]
+┌─────────────────────────────────────────────────────────┐
+│  Report Configuration                                   │
+│  Latitude:  [____]  ← Enter manually                   │
+│  Longitude: [____]  ← Enter manually                   │
+│  Variable:  [Temperature ▼]                            │
+│  Start:     [2000-01-01]                               │
+│  End:       [2020-12-31]                               │
+└─────────────────────────────────────────────────────────┘
+
+STEP 3: Generate Reports
+(Same as Step 5 above)
+
+============================================================
+BACKGROUND CONSISTENCY:
+============================================================
+
+Dashboard:
+┌─────────────────────────────────────────────────────────┐
+│  [Video Background: Climora.mp4]                       │
+│  [Dark Overlay]                                         │
+│  [Content on top]                                       │
+└─────────────────────────────────────────────────────────┘
+
+Reports:
+┌─────────────────────────────────────────────────────────┐
+│  [Same Video Background: Climora.mp4]                  │
+│  [Same Dark Overlay]                                    │
+│  [Content on top]                                       │
+└─────────────────────────────────────────────────────────┘
+
+Result: Seamless transition, consistent experience!
+
+============================================================
+KEY BENEFITS:
+============================================================
+
+1. No Re-entering Data
+   - Coordinates automatically transferred
+   - Variable and dates preserved
+   - Saves time and reduces errors
+
+2. Seamless Workflow
+   - Natural progression: View → Analyze → Report
+   - One-click navigation
+   - Consistent interface
+
+3. Flexible Options
+   - Can edit pre-filled values
+   - Can go directly to Reports
+   - Multiple report types available
+
+4. Visual Consistency
+   - Same background throughout
+   - Professional appearance
+   - Smooth transitions
+
+============================================================

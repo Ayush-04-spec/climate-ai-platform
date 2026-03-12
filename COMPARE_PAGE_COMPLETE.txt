@@ -1,0 +1,123 @@
+✅ COMPARE PAGE - COMPLETE
+==========================
+
+WHAT WAS CREATED:
+-----------------
+A new "Compare" page that allows users to:
+- Select TWO different locations
+- Fetch climate data for both
+- View BOTH datasets on a SINGLE GRAPH
+- Compare patterns side-by-side
+
+KEY FEATURES:
+-------------
+✓ Two separate interactive maps (one per location)
+✓ Independent coordinate inputs for each location
+✓ Overlaid visualization with color coding:
+  - Location 1: BLUE line
+  - Location 2: RED line
+✓ Three fetch options:
+  - Fetch Location 1 only
+  - Fetch Location 2 only
+  - Fetch both simultaneously
+✓ Common parameters (variable, dates) for fair comparison
+✓ Legend showing which line is which location
+✓ Shared Y-axis scale for accurate comparison
+
+HOW IT WORKS:
+-------------
+1. User selects Location 1 on first map (or enters coordinates)
+2. User selects Location 2 on second map (or enters coordinates)
+3. User sets common parameters (variable, date range)
+4. User clicks "Fetch Both Locations" (or fetch individually)
+5. Chart displays BOTH datasets as overlaid lines
+6. Blue line = Location 1
+7. Red line = Location 2
+8. Legend shows coordinates for each
+
+LAYOUT:
+-------
+┌─────────────────────────────────────┐
+│     COMPARISON CHART (Full Width)   │
+│  Blue Line (Loc 1) + Red Line (Loc 2)│
+└─────────────────────────────────────┘
+
+┌──────────────────┬──────────────────┐
+│   LOCATION 1     │   LOCATION 2     │
+│   - Map          │   - Map          │
+│   - Lat/Lon      │   - Lat/Lon      │
+│   - Fetch Btn    │   - Fetch Btn    │
+└──────────────────┴──────────────────┘
+
+┌─────────────────────────────────────┐
+│      COMMON PARAMETERS              │
+│  Variable | Start Date | End Date   │
+│      [Fetch Both Locations]         │
+└─────────────────────────────────────┘
+
+USE CASES:
+----------
+✓ Compare city vs countryside
+✓ Compare coastal vs inland
+✓ Compare different countries
+✓ Compare north vs south
+✓ Compare east vs west
+✓ Study urban heat island effect
+✓ Analyze regional climate differences
+
+EXAMPLE COMPARISONS:
+--------------------
+1. Delhi (28.6139, 77.2090) vs Mumbai (19.0760, 72.8777)
+   → Continental vs Coastal climate
+
+2. New York (40.7128, -74.0060) vs LA (34.0522, -118.2437)
+   → East Coast vs West Coast
+
+3. London (51.5074, -0.1278) vs Paris (48.8566, 2.3522)
+   → Similar latitude comparison
+
+FILES CREATED:
+--------------
+✓ Frontend/Climora/Climora/src/pages/Compare.jsx
+✓ Frontend/Climora/Climora/src/pages/Compare.css
+✓ Updated: App.jsx (added route)
+✓ Updated: Navbar.jsx (added link)
+
+NAVIGATION:
+-----------
+Access via: Navbar → "Compare" link
+URL: http://localhost:5173/compare
+
+HOW TO TEST:
+------------
+1. Start frontend: npm run dev
+2. Click "Compare" in navbar
+3. Click on first map to select Location 1
+4. Click on second map to select Location 2
+5. Select variable (Temperature/Precipitation/Wind Speed)
+6. Click "Fetch Both Locations"
+7. See both lines overlaid on the chart!
+
+VISUAL INDICATORS:
+------------------
+✓ Blue line = Location 1
+✓ Red line = Location 2
+✓ Legend shows coordinates
+✓ Shared scale for accurate comparison
+✓ Grid lines for reference
+✓ Clear axis labels
+
+TECHNICAL DETAILS:
+------------------
+- Uses same API as Dashboard
+- Canvas-based rendering
+- Handles up to 30 data points per location
+- Automatic scaling to fit both datasets
+- Responsive design
+- Error handling for missing data
+
+STATUS: ✅ COMPLETE AND READY TO USE
+
+The Compare page is fully functional and allows side-by-side
+comparison of climate data from two different locations on a
+single overlaid graph!

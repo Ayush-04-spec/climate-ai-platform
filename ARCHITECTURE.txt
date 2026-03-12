@@ -1,0 +1,128 @@
+============================================================
+🏗️ CLIMATE ADVISOR AI - ARCHITECTURE
+============================================================
+
+┌─────────────────────────────────────────────────────────┐
+│                    USER'S BROWSER                       │
+│              http://localhost:5173                      │
+│                                                         │
+│  ┌───────────────────────────────────────────────┐    │
+│  │         REACT FRONTEND (Vite)                 │    │
+│  │                                               │    │
+│  │  • Dashboard.jsx (Main page)                 │    │
+│  │  • Chatbot.jsx (AI Chat interface)           │    │
+│  │  • api.js (HTTP client with axios)           │    │
+│  │                                               │    │
+│  │  Features:                                    │    │
+│  │  - Map with coordinate selection             │    │
+│  │  - Climate data visualization                │    │
+│  │  - Floating chatbot button                   │    │
+│  │  - Date range picker                         │    │
+│  └───────────────────────────────────────────────┘    │
+└─────────────────────────────────────────────────────────┘
+                         │
+                         │ HTTP Requests
+                         │ (CORS enabled)
+                         ▼
+┌─────────────────────────────────────────────────────────┐
+│              DJANGO BACKEND SERVER                      │
+│           http://127.0.0.1:8000                        │
+│                                                         │
+│  ┌───────────────────────────────────────────────┐    │
+│  │           API ENDPOINTS                       │    │
+│  │                                               │    │
+│  │  /get_timeseries          Climate data       │    │
+│  │  /api/chatbot/chat/       Send messages      │    │
+│  │  /api/chatbot/analyze/    Analyze location   │    │
+│  │  /api/chatbot/recommendations/  Get advice   │    │
+│  └───────────────────────────────────────────────┘    │
+│                         │                              │
+│  ┌───────────────────────────────────────────────┐    │
+│  │         CHATBOT APPLICATION                   │    │
+│  │                                               │    │
+│  │  • views.py (API handlers)                   │    │
+│  │  • llm_service_enhanced.py (OpenAI)          │    │
+│  │  • climate_analyzer.py (Data processing)     │    │
+│  │  • rule_engine.py (Fallback logic)           │    │
+│  │  • models.py (Database)                      │    │
+│  └───────────────────────────────────────────────┘    │
+│                         │                              │
+│                         ▼                              │
+│  ┌───────────────────────────────────────────────┐    │
+│  │            OPENAI API                         │    │
+│  │                                               │    │
+│  │  • GPT-4 for intelligent responses           │    │
+│  │  • Context-aware conversations               │    │
+│  │  • Location identification                   │    │
+│  └───────────────────────────────────────────────┘    │
+│                         │                              │
+│                         ▼                              │
+│  ┌───────────────────────────────────────────────┐    │
+│  │         CLIMATE DATA FILES                    │    │
+│  │                                               │    │
+│  │  • NetCDF files with climate indicators      │    │
+│  │  • Temperature, precipitation, wind, etc.    │    │
+│  │  • Historical data (2000-2020)               │    │
+│  └───────────────────────────────────────────────┘    │
+└─────────────────────────────────────────────────────────┘
+
+============================================================
+DATA FLOW:
+============================================================
+
+1. User enters coordinates in React frontend
+2. Frontend sends request to Django backend
+3. Backend extracts climate data from NetCDF files
+4. Backend sends data to OpenAI for analysis
+5. OpenAI generates intelligent response
+6. Backend returns response to frontend
+7. Frontend displays in chatbot interface
+
+============================================================
+USER TYPES & RECOMMENDATIONS:
+============================================================
+
+🌾 FARMER
+   - Crop recommendations
+   - Planting schedules
+   - Irrigation needs
+   - Frost warnings
+
+🏗️ ARCHITECT
+   - Building materials
+   - Insulation requirements
+   - Drainage systems
+   - Climate-resilient design
+
+🏙️ URBAN PLANNER
+   - Infrastructure planning
+   - Green spaces
+   - Flood management
+   - Heat island mitigation
+
+🔬 RESEARCHER
+   - Detailed climate analysis
+   - Statistical trends
+   - Data patterns
+   - Research insights
+
+============================================================
+RISK ASSESSMENT:
+============================================================
+
+🌊 FLOOD RISK
+   - Based on precipitation patterns
+   - Historical flood data
+   - Drainage capacity
+
+🔥 HEAT RISK
+   - Temperature extremes
+   - Heat wave frequency
+   - Urban heat effects
+
+💨 WIND RISK
+   - Wind speed patterns
+   - Storm frequency
+   - Structural considerations
+
+============================================================

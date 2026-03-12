@@ -1,0 +1,130 @@
+🚀 QUICK TEST GUIDE - CHATBOT WITH QUERY-SPECIFIC RESPONSES
+============================================================
+
+⚡ FASTEST WAY TO TEST:
+-----------------------
+
+1. START SERVERS (2 terminals):
+
+Terminal 1:
+cd Climate-Data-Extraction-users-app/Climate-Data-Extraction-users-app
+python manage.py runserver
+
+Terminal 2:
+cd Frontend/Climora/Climora
+npm run dev
+
+
+2. OPEN BROWSER:
+http://localhost:5173
+
+
+3. TEST FLOW:
+a) Dashboard → Enter: 28.6139, 77.2090 (Delhi)
+b) Select: Temperature, dates 2000-01-01 to 2020-12-31
+c) Click "Fetch Climate Data"
+d) Wait for chart to appear
+e) Click "Analyze with AI"
+
+
+4. TRY DIFFERENT QUERIES:
+
+Select "Farmer" and ask:
+✓ "What crops should I grow?"
+✓ "How should I manage irrigation?"
+✓ "What are the climate risks?"
+
+Select "Architect" and ask:
+✓ "What building materials are best?"
+✓ "How should I design for this climate?"
+✓ "What cooling strategies work here?"
+
+Select "Urban Planner" and ask:
+✓ "What infrastructure is needed?"
+✓ "How to prepare for extreme weather?"
+✓ "What green spaces are recommended?"
+
+Select "Researcher" and ask:
+✓ "Analyze the temperature trends"
+✓ "What patterns do you see?"
+✓ "What research is suggested?"
+
+
+5. VERIFY:
+✓ Each query gets a DIFFERENT response
+✓ Responses reference the chart
+✓ Responses are role-specific
+✓ Responses use actual data (mean, min, max)
+
+
+📊 WHAT TO EXPECT:
+------------------
+
+WITH OPENAI API KEY:
+- Detailed, conversational responses
+- Specific to your question
+- References visualization data
+- Provides reasoning
+- ChatGPT-style answers
+
+WITHOUT OPENAI API KEY:
+- Role-based recommendations
+- References visualization stats
+- Actionable advice
+- Specific to user type
+- Still very useful!
+
+
+🔑 OPTIONAL - ADD OPENAI KEY:
+------------------------------
+
+PowerShell:
+$env:OPENAI_API_KEY="sk-your-key-here"
+
+Then restart backend (Terminal 1):
+Ctrl+C
+python manage.py runserver
+
+
+✅ SUCCESS INDICATORS:
+----------------------
+
+✓ Different queries → Different answers
+✓ Farmer gets crop advice
+✓ Architect gets building advice
+✓ Responses mention chart data
+✓ Responses reference mean/min/max values
+✓ No generic "I understand your question" responses
+
+
+❌ IF SOMETHING'S WRONG:
+------------------------
+
+Issue: Same response for all queries
+Fix: Check Django console for errors, restart backend
+
+Issue: "No climate data loaded"
+Fix: Go back to Dashboard, fetch data first
+
+Issue: Chatbot not responding
+Fix: Check both servers are running, check browser console
+
+
+📝 EXAMPLE TEST SEQUENCE:
+-------------------------
+
+1. Dashboard: Fetch data for Delhi (28.6139, 77.2090)
+2. Analysis: Select "Farmer"
+3. Ask: "What crops should I grow?"
+4. Verify: Response mentions specific crops
+5. Ask: "What are the risks?"
+6. Verify: Response is DIFFERENT, mentions risks
+7. Change to "Architect"
+8. Ask: "What materials should I use?"
+9. Verify: Response is about BUILDING, not crops
+10. Success! ✅
+
+
+⏱️ TOTAL TEST TIME: 5 minutes
+🎯 GOAL: Verify each query gets unique, specific response
+✅ STATUS: Ready to test!

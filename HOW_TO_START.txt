@@ -1,0 +1,70 @@
+============================================================
+HOW TO START THE APPLICATION
+============================================================
+
+CURRENT STATUS:
+✅ Django Backend is RUNNING on http://127.0.0.1:8000/
+❌ React Frontend needs to be started
+
+============================================================
+OPTION 1: Start Frontend from Root Directory (EASIEST)
+============================================================
+
+In PowerShell, from the root directory:
+C:\Users\ayush\OneDrive\Desktop\HackOverflow 4.0>
+
+Run:
+.\START_FRONTEND_FROM_ROOT.bat
+
+This will:
+1. Navigate to Frontend/Climora/Climora
+2. Install dependencies (npm install)
+3. Start the dev server on http://localhost:5173
+
+============================================================
+OPTION 2: Navigate with Quotes (PowerShell)
+============================================================
+
+cd "C:\Users\ayush\OneDrive\Desktop\HackOverflow 4.0\Frontend\Climora\Climora"
+.\START_FRONTEND.bat
+
+Note: Use QUOTES around paths with spaces!
+
+============================================================
+OPTION 3: Manual Commands
+============================================================
+
+cd "Frontend\Climora\Climora"
+npm install
+npm run dev
+
+============================================================
+AFTER BOTH SERVERS ARE RUNNING
+============================================================
+
+1. Backend: http://127.0.0.1:8000/ ✅ RUNNING
+2. Frontend: http://localhost:5173 (will start after running above)
+
+3. Open browser and go to: http://localhost:5173
+
+4. Test the integration:
+   - Enter latitude (e.g., 40.7128)
+   - Enter longitude (e.g., -74.0060)
+   - Select date range
+   - Click "Fetch Climate Data"
+   - Click chatbot icon (🤖) to open chat
+   - Ask questions about the climate data
+
+============================================================
+TROUBLESHOOTING
+============================================================
+
+If you get "npm not found":
+- Make sure Node.js is installed
+- Restart PowerShell after installing Node.js
+
+If port 5173 is already in use:
+- Close any other Vite/React dev servers
+- Or the script will use the next available port
+
+============================================================

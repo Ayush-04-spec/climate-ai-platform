@@ -1,0 +1,65 @@
+============================================================
+📋 EXACT COMMANDS TO RUN - COPY & PASTE
+============================================================
+
+YOUR CURRENT LOCATION:
+PS C:\Users\ayush\OneDrive\Desktop\HackOverflow 4.0\Climate-Data-Extraction-users-app\Climate-Data-Extraction-users-app>
+
+============================================================
+OPTION 1: TWO SEPARATE COMMANDS (RECOMMENDED)
+============================================================
+
+Command 1: Go to root directory
+cd ..\..
+
+Command 2: Start frontend
+.\START_FRONTEND_FROM_ROOT.bat
+
+============================================================
+OPTION 2: ONE COMBINED COMMAND
+============================================================
+
+cd ..\.. ; .\START_FRONTEND_FROM_ROOT.bat
+
+============================================================
+OPTION 3: IF BATCH FILE DOESN'T WORK
+============================================================
+
+cd ..\..
+powershell -ExecutionPolicy Bypass -File .\START_FRONTEND_SIMPLE.ps1
+
+============================================================
+OPTION 4: MANUAL COMMANDS
+============================================================
+
+cd "Frontend\Climora\Climora"
+npm install
+npm run dev
+
+============================================================
+WHAT YOU'LL SEE:
+============================================================
+
+> react-app@1.0.0 dev
+> vite
+
+  VITE v5.x.x  ready in xxx ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: use --host to expose
+  ➜  press h + enter to show help
+
+============================================================
+THEN OPEN IN BROWSER:
+============================================================
+
+http://localhost:5173
+
+============================================================
+VERIFY BOTH SERVERS:
+============================================================
+
+Backend:  http://127.0.0.1:8000/  ✅ Already running
+Frontend: http://localhost:5173    ⏳ Will start after command
+
+============================================================

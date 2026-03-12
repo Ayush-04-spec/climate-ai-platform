@@ -1,0 +1,106 @@
+🚀 INSTALL DEPENDENCIES & TEST CHATBOT
+=======================================
+
+You're missing some Python packages. Let's fix that!
+
+STEP 1: Install Missing Packages
+---------------------------------
+Run these commands in your virtual environment:
+
+pip install django-cors-headers
+pip install requests
+
+Or install everything at once:
+pip install django django-cors-headers requests xarray netCDF4 numpy
+
+
+STEP 2: Set OpenAI API Key
+---------------------------
+Get your key from: https://platform.openai.com/api-keys
+
+Then set it:
+$env:OPENAI_API_KEY="sk-your-actual-key-here"
+
+
+STEP 3: Test API Key (Simple Test - No Django)
+-----------------------------------------------
+python test_openai_simple.py
+
+Expected output:
+✅ Found: sk-proj-ab...
+✅ SUCCESS!
+✅ OpenAI API is working correctly!
+
+
+STEP 4: Start Django Server
+----------------------------
+python manage.py runserver
+
+Look for these messages in console:
+[CHATBOT] Using OpenAI API key: sk-proj-ab...
+[CHATBOT] ✅ OpenAI API SUCCESS
+
+
+STEP 5: Test Chatbot
+---------------------
+1. Open Analysis page in browser
+2. Select user type (Farmer/Architect/etc.)
+3. Select language
+4. Ask: "What crops should I grow?"
+5. Ask: "What are the climate risks?"
+6. Ask: "What building materials are best?"
+
+Each should give DIFFERENT, specific answers!
+
+
+TROUBLESHOOTING
+---------------
+
+Error: "No module named 'corsheaders'"
+Fix: pip install django-cors-headers
+
+Error: "No module named 'requests'"
+Fix: pip install requests
+
+Error: "No module named 'xarray'"
+Fix: pip install xarray netCDF4
+
+Error: "OPENAI_API_KEY not found"
+Fix: $env:OPENAI_API_KEY="sk-your-key-here"
+
+Error: "401 Unauthorized"
+Fix: Invalid API key, get new one from platform.openai.com
+
+
+QUICK COMMANDS
+--------------
+# Activate virtual environment
+.\venv\Scripts\Activate.ps1
+
+# Install packages
+pip install django-cors-headers requests
+
+# Set API key
+$env:OPENAI_API_KEY="sk-your-key-here"
+
+# Test API key
+python test_openai_simple.py
+
+# Start server
+python manage.py runserver
+
+# In another terminal, start frontend
+cd ../../Frontend/Climora/Climora
+npm run dev
+
+
+SUCCESS INDICATORS
+------------------
+✅ test_openai_simple.py shows "SUCCESS!"
+✅ Django console shows "[CHATBOT] ✅ OpenAI API SUCCESS"
+✅ Different queries get different responses
+✅ Responses in selected language
+✅ No generic "I understand your question" responses
+
+
+That's it! Your chatbot will now work with OpenAI!

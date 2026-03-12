@@ -1,0 +1,238 @@
+============================================================
+🎬 WHAT TO EXPECT - STEP BY STEP
+============================================================
+
+STEP 1: Running the Commands
+============================================================
+
+When you run: cd ..\..
+You'll see:
+PS C:\Users\ayush\OneDrive\Desktop\HackOverflow 4.0>
+
+When you run: .\START_FRONTEND_FROM_ROOT.bat
+You'll see:
+============================================================
+Starting React Frontend Server
+============================================================
+
+Installing dependencies...
+(This takes 1-2 minutes the first time)
+
+npm will download packages:
+- react
+- react-dom
+- vite
+- axios
+- react-router-dom
+
+============================================================
+
+STEP 2: Server Starting
+============================================================
+
+You'll see:
+> react-app@1.0.0 dev
+> vite
+
+  VITE v5.0.0  ready in 523 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: use --host to expose
+  ➜  press h + enter to show help
+
+✅ THIS MEANS IT'S WORKING!
+
+============================================================
+
+STEP 3: Opening the Browser
+============================================================
+
+Open: http://localhost:5173
+
+You'll see:
+- Climora logo/header
+- "Climate Advisor AI" title
+- Input fields for latitude and longitude
+- Date range selectors
+- "Fetch Climate Data" button
+- Interactive map (if configured)
+- A floating chatbot icon (🤖) in the bottom right corner
+
+============================================================
+
+STEP 4: Entering Data
+============================================================
+
+Try these coordinates (New York City):
+- Latitude: 40.7128
+- Longitude: -74.0060
+- Start Date: 2000-01-01
+- End Date: 2020-12-31
+
+Click "Fetch Climate Data"
+
+You'll see:
+- Loading indicator
+- Climate data chart appears
+- Temperature/precipitation/wind data displayed
+
+============================================================
+
+STEP 5: Using the Chatbot
+============================================================
+
+Click the 🤖 icon in bottom right
+
+Chatbot window opens with:
+- "Climate Advisor AI" header
+- User type selection buttons:
+  [ Farmer ] [ Architect ] [ Urban Planner ] [ Researcher ]
+- Welcome message from bot
+- Input field at bottom
+
+Select a user type (e.g., "Farmer")
+
+Bot responds:
+"Hello! I'm your Climate Advisor AI for farmers. 
+I can help you with crop recommendations, planting 
+schedules, and climate risks. How can I assist you?"
+
+============================================================
+
+STEP 6: Asking Questions
+============================================================
+
+Type: "What's the temperature trend?"
+
+You'll see:
+- Your message appears on the right
+- "Bot is typing..." indicator
+- Bot response appears on the left (takes 2-3 seconds)
+
+Bot responds with something like:
+"Based on the climate data for 40.7128°N, -74.0060°E 
+(New York City area), the temperature shows an increasing 
+trend over the past 20 years. The average temperature 
+has risen by approximately 1.2°C, with more frequent 
+heat waves in summer months..."
+
+============================================================
+
+STEP 7: More Questions
+============================================================
+
+Try these questions:
+
+For Farmers:
+- "What crops should I plant?"
+- "When is the best planting season?"
+- "Is there drought risk?"
+
+For Architects:
+- "What building materials are best?"
+- "How should I design for this climate?"
+- "What insulation do I need?"
+
+For Urban Planners:
+- "Is there flood risk?"
+- "How should we plan infrastructure?"
+- "What about green spaces?"
+
+For Researchers:
+- "Analyze the precipitation patterns"
+- "What are the climate trends?"
+- "Show me statistical data"
+
+============================================================
+
+STEP 8: Chatbot Features
+============================================================
+
+The chatbot will:
+✅ Remember your location (lat/lon)
+✅ Use actual climate data from the backend
+✅ Provide user-specific recommendations
+✅ Assess risks (flood, heat, wind)
+✅ Identify your location by name
+✅ Give ChatGPT-style conversational responses
+✅ Maintain conversation context
+
+============================================================
+
+WHAT YOU WON'T SEE:
+============================================================
+
+❌ "Source: OpenAI" or similar attribution
+❌ Raw data dumps
+❌ Technical jargon (unless you're a Researcher)
+❌ Empty responses
+❌ CORS errors (we fixed those!)
+
+============================================================
+
+PERFORMANCE EXPECTATIONS:
+============================================================
+
+- Frontend loads: < 2 seconds
+- Climate data fetch: 2-5 seconds
+- Chatbot response: 2-4 seconds
+- Smooth animations and transitions
+- No page reloads needed
+
+============================================================
+
+BROWSER CONSOLE (F12):
+============================================================
+
+You should see:
+✅ No red errors
+✅ Successful API calls (200 status)
+✅ "Climate data fetched successfully" logs
+
+You should NOT see:
+❌ CORS errors
+❌ 404 errors
+❌ Network errors
+❌ JavaScript errors
+
+============================================================
+
+BOTH TERMINALS:
+============================================================
+
+Terminal 1 (Django):
+- Shows API requests coming in
+- [12/Mar/2026 19:50:27] "GET /get_timeseries?..." 200
+- [12/Mar/2026 19:50:30] "POST /api/chatbot/chat/" 200
+
+Terminal 2 (React):
+- Shows Vite dev server running
+- Hot module replacement (HMR) updates
+- No errors
+
+============================================================
+
+SUCCESS INDICATORS:
+============================================================
+
+✅ Both servers running without errors
+✅ Frontend loads in browser
+✅ Can enter coordinates
+✅ Climate data fetches successfully
+✅ Chatbot icon appears
+✅ Chatbot opens and responds
+✅ Responses are intelligent and relevant
+✅ No console errors
+
+============================================================
+
+IF SOMETHING DOESN'T MATCH:
+============================================================
+
+→ Check TROUBLESHOOTING.txt
+→ Verify both servers are running
+→ Check browser console (F12)
+→ Check Django terminal for errors
+→ Refresh the browser page
+
+============================================================

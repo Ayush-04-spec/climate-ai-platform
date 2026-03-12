@@ -1,0 +1,78 @@
+============================================================
+✅ STARTUP CHECKLIST
+============================================================
+
+STEP 1: Verify Backend is Running
+□ Django server running on http://127.0.0.1:8000/
+□ No errors in Django console
+□ You see "Starting development server at http://127.0.0.1:8000/"
+
+STATUS: ✅ DONE (Backend is running)
+
+============================================================
+
+STEP 2: Navigate to Root Directory
+□ Currently in: Climate-Data-Extraction-users-app\Climate-Data-Extraction-users-app
+□ Run command: cd ..\..
+□ Now in: HackOverflow 4.0 directory
+
+COMMAND: cd ..\..
+
+============================================================
+
+STEP 3: Start Frontend Server
+□ Run command: .\START_FRONTEND_FROM_ROOT.bat
+□ npm installs dependencies (wait 1-2 minutes)
+□ Vite server starts
+□ You see "Local: http://localhost:5173/"
+
+COMMAND: .\START_FRONTEND_FROM_ROOT.bat
+
+============================================================
+
+STEP 4: Open in Browser
+□ Open browser (Chrome, Firefox, Edge)
+□ Navigate to: http://localhost:5173
+□ You see the Climora dashboard
+□ No errors in browser console (F12)
+
+URL: http://localhost:5173
+
+============================================================
+
+STEP 5: Test Climate Data
+□ Enter latitude: 40.7128
+□ Enter longitude: -74.0060
+□ Select start date
+□ Select end date
+□ Click "Fetch Climate Data"
+□ Data loads successfully
+
+============================================================
+
+STEP 6: Test Chatbot
+□ Click chatbot icon (🤖) in bottom right
+□ Chatbot window opens
+□ Select user type (Farmer/Architect/Urban Planner/Researcher)
+□ Type a question
+□ Chatbot responds with AI-generated answer
+
+TEST QUESTIONS:
+- "What's the temperature trend?"
+- "Is there flood risk here?"
+- "What should I know about this location?"
+
+============================================================
+
+VERIFICATION: Both Servers Running
+□ Backend: http://127.0.0.1:8000/ ✅
+□ Frontend: http://localhost:5173 ⏳
+
+============================================================
+
+IF ANYTHING FAILS:
+→ Read TROUBLESHOOTING.txt
+→ Check browser console (F12)
+→ Check Django console for errors
+
+============================================================
